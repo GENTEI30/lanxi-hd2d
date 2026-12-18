@@ -35,6 +35,7 @@ npm run validate     # 资产清单与 PNG 完整性校验
 npm run e2e          # 无头 Chrome 实机全流程冒烟：61 项断言 + 18 张截图（约 2 分钟）
 npm run build:single # 重新打包单文件版 → dist/lanxi-hd2d.html
 npm run e2e:single   # 以 file:// 验证单文件版：23 项断言（约 35 秒）
+npm run e2e:online   # 用无头 Chrome 验证线上 GitHub Pages 地址：15 项断言（约 25 秒）
 npm run assets       # 重新生成全部像素资产（需带 Pillow 的 Python）
 ```
 
@@ -48,7 +49,7 @@ npm run assets       # 重新生成全部像素资产（需带 Pillow 的 Python
 | `tools/` | `serve.mjs` 静态服务器、`build_single.mjs` 单文件打包器、`asset_pipeline/*.py` 像素资产生成管线、`validate_assets.mjs` 资产校验、`e2e/` 无头浏览器驱动与验证脚本 |
 | `tests/` | 6 个 `node:test` 测试文件共 52 项：地图连通与高低差、战斗全规则、剧情目标流转、存档回退、网格/模型工厂/场景闭包、单文件打包自包含 |
 | `docs/` | [README.md](docs/README.md) 总览与数值表 · [ARCHITECTURE.md](docs/ARCHITECTURE.md) 架构与扩展指南 · [GRAYBOX_TESTING.md](docs/GRAYBOX_TESTING.md) 灰盒与质量验证方法 |
-| `public/_e2e/` | 实机冒烟与单文件验证自动产出的截图 |
+| `public/_e2e/` | 实机冒烟、单文件版与线上 Pages 验证自动产出的截图 |
 
 ## 发布与构建
 

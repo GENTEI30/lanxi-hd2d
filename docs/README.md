@@ -29,6 +29,7 @@ npm run validate   # 校验资产清单与 PNG 文件完整性
 npm run e2e        # 无头 Chrome 实机全流程冒烟（61 项断言 + 18 张截图，约 2 分钟）
 npm run build:single # 打包单文件发行版 → dist/lanxi-hd2d.html（双击即可离线游玩，见 §11）
 npm run e2e:single   # 以 file:// 直接打开单文件版做实机验证（23 项断言，约 35 秒）
+npm run e2e:online   # 用无头 Chrome 验证线上 GitHub Pages 地址（15 项断言，约 25 秒）
 npm run assets     # 重新生成全部像素资产（需要带 Pillow 的 Python，见 §6）
 ```
 
@@ -197,6 +198,7 @@ npm run assets     # 重新生成全部像素资产（需要带 Pillow 的 Pytho
 | `npm test` | 6 个测试文件 52 项：地图连通/高低差/横穿河流、战斗全规则、剧情与目标流转、存档与回退、网格构建/模型与道具工厂/场景闭包/资产清单、单文件打包自包含性 | 52 / 52 通过（约 1.3s） |
 | `npm run validate` | 资产清单与 PNG 校验（122 个 PNG，348 KB） | 全部通过（3 条小文件提示为纯色粒子） |
 | `npm run e2e` | 无头 Chrome 实机完整通关：标题 → 开场 → 村庄 → 灰盒 → 岑伯 → 雾灵战（BP/技能面板/回复）→ 出村 → 阿芷 → 两处宝箱 → 石桥 → 首领战（破防+真姿）→ 结局 → 回标题 → 存档写入 | 61 / 61 断言通过，0 运行期错误（约 120s） |
+| `npm run e2e:online` | 线上 GitHub Pages 地址（<https://gentei30.github.io/lanxi-hd2d/>）实机验证：HTTPS、内联贴图入显存零缺失、标题 → 新游戏 → 村庄探索、长按 `D` 真实移动、仅 1 个文档请求且无外部资源 | 15 / 15 断言通过（约 25s） |
 | `npm run build:single` / `npm run e2e:single` | 打包 `dist/lanxi-hd2d.html`（约 960 KB，28 个模块 + 122 张图全内联）并以 `file://` 实机打开：标题 → 新游戏 → 村内探索 → 岑伯对话 → 雾灵战 → 结算 → 存档 | 构建约 0.2s；23 / 23 断言通过，零 http(s) 请求（约 35s） |
 
 e2e 依赖本机 Chrome/Edge，默认用 GPU（ANGLE D3D11，1280×720 实测 120 fps）；`node tools/e2e/cdp-smoke.mjs --software` 可切 SwiftShader 软件渲染（约 7 fps，仅兜底）。参见 [GRAYBOX_TESTING.md](GRAYBOX_TESTING.md)。

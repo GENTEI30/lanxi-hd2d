@@ -11,6 +11,7 @@
     "assets": "node tools/run_assets.mjs",
     "e2e": "node tools/e2e/cdp-smoke.mjs",
     "e2e:single": "node tools/e2e/verify-single.mjs",
+    "e2e:online": "node tools/e2e/verify-online.mjs",
     "build:single": "node tools/build_single.mjs",
     "validate": "node tools/validate_assets.mjs"
   },

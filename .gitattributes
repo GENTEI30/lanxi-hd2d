@@ -1,0 +1,5 @@
+# 统一以 LF 入库，避免 Windows 克隆后脚本 / 单文件 HTML 出现 CRLF 差异
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary

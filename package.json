@@ -1,0 +1,20 @@
+{
+  "name": "lanxi-hd2d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "《歧路旅人：岚溪纪行》—— 零依赖 WebGL2 HD-2D 同人可玩序章（岚溪村 + 雾隐山径）",
+  "scripts": {
+    "start": "node tools/serve.mjs 4173",
+    "serve": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.js",
+    "assets": "node tools/run_assets.mjs",
+    "e2e": "node tools/e2e/cdp-smoke.mjs",
+    "e2e:single": "node tools/e2e/verify-single.mjs",
+    "build:single": "node tools/build_single.mjs",
+    "validate": "node tools/validate_assets.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

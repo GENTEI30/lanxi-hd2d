@@ -1,0 +1,11 @@
+# WorkBuddy 工作区数据（记忆、临时凭据、构建中间产物）——不随仓库分发
+.workbuddy/
+
+# 编辑器/系统杂项
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# WorkBuddy 产物展示元数据（仅本机预览面板使用）
+*.miora

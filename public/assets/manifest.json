@@ -1,0 +1,932 @@
+{
+  "version": 1,
+  "game": "歧路旅人：岚溪纪行",
+  "generatedBy": "tools/asset_pipeline",
+  "spritesheets": {
+    "hero_run": {
+      "src": "generated/hero_run.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "cols": 6,
+      "rows": 4,
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "fps": 12,
+      "loop": true,
+      "note": "主角洛伊·四方跑步 48x48；行序：下/左/右/上"
+    },
+    "hero_idle": {
+      "src": "generated/hero_idle.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "cols": 4,
+      "rows": 4,
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "fps": 4,
+      "loop": true,
+      "note": "主角洛伊·四方待机 48x48"
+    },
+    "npc_elder": {
+      "src": "generated/npc_elder.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "cols": 4,
+      "rows": 4,
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "fps": 6,
+      "name": "岑伯",
+      "role": "岚溪村守火人",
+      "kind": "npc"
+    },
+    "npc_liu": {
+      "src": "generated/npc_liu.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "cols": 4,
+      "rows": 4,
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "fps": 6,
+      "name": "柳婶",
+      "role": "歇云居茶肆老板娘",
+      "kind": "npc"
+    },
+    "npc_he": {
+      "src": "generated/npc_he.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "cols": 4,
+      "rows": 4,
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "fps": 6,
+      "name": "阿禾",
+      "role": "村中孩童",
+      "kind": "npc"
+    },
+    "npc_qin": {
+      "src": "generated/npc_qin.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "cols": 4,
+      "rows": 4,
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "fps": 6,
+      "name": "老秦",
+      "role": "铁匠",
+      "kind": "npc"
+    },
+    "npc_heng": {
+      "src": "generated/npc_heng.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "cols": 4,
+      "rows": 4,
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "fps": 6,
+      "name": "阿蘅",
+      "role": "采药姑娘",
+      "kind": "npc"
+    },
+    "npc_shen": {
+      "src": "generated/npc_shen.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "cols": 4,
+      "rows": 4,
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "fps": 6,
+      "name": "沈夫子",
+      "role": "游历学者",
+      "kind": "npc"
+    },
+    "npc_zhi": {
+      "src": "generated/npc_zhi.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "cols": 4,
+      "rows": 4,
+      "directions": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "fps": 6,
+      "name": "阿芷",
+      "role": "雾隐山径采药人",
+      "kind": "npc"
+    },
+    "enemy_wisp": {
+      "src": "generated/enemy_wisp.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "cols": 2,
+      "rows": 2,
+      "fps": 6,
+      "loop": true,
+      "name": "雾灵",
+      "kind": "enemy",
+      "hp": 34
+    },
+    "enemy_wolf": {
+      "src": "generated/enemy_wolf.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "cols": 2,
+      "rows": 2,
+      "fps": 6,
+      "loop": true,
+      "name": "山狼",
+      "kind": "enemy",
+      "hp": 44
+    },
+    "enemy_boss": {
+      "src": "generated/enemy_boss.png",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "cols": 2,
+      "rows": 2,
+      "fps": 4,
+      "loop": true,
+      "name": "雾魇",
+      "kind": "enemy",
+      "hp": 140
+    }
+  },
+  "textures": {
+    "tree_maple_red": {
+      "src": "tex/tree_maple_red.png",
+      "worldWidth": 6.4,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 112,
+      "pixelHeight": 136
+    },
+    "tree_maple_red_b": {
+      "src": "tex/tree_maple_red_b.png",
+      "worldWidth": 5.6,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 112,
+      "pixelHeight": 136
+    },
+    "tree_maple_orange": {
+      "src": "tex/tree_maple_orange.png",
+      "worldWidth": 6.0,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 112,
+      "pixelHeight": 136
+    },
+    "tree_maple_orange_b": {
+      "src": "tex/tree_maple_orange_b.png",
+      "worldWidth": 5.2,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 112,
+      "pixelHeight": 136
+    },
+    "tree_maple_gold": {
+      "src": "tex/tree_maple_gold.png",
+      "worldWidth": 5.8,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 112,
+      "pixelHeight": 136
+    },
+    "tree_maple_gold_b": {
+      "src": "tex/tree_maple_gold_b.png",
+      "worldWidth": 5.0,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 112,
+      "pixelHeight": 136
+    },
+    "tree_ginkgo": {
+      "src": "tex/tree_ginkgo.png",
+      "worldWidth": 6.8,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 112,
+      "pixelHeight": 140
+    },
+    "tree_ginkgo_b": {
+      "src": "tex/tree_ginkgo_b.png",
+      "worldWidth": 5.6,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 104,
+      "pixelHeight": 128
+    },
+    "tree_pine": {
+      "src": "tex/tree_pine.png",
+      "worldWidth": 6.6,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 104,
+      "pixelHeight": 136
+    },
+    "tree_pine_b": {
+      "src": "tex/tree_pine_b.png",
+      "worldWidth": 5.6,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 96,
+      "pixelHeight": 124
+    },
+    "tree_bamboo": {
+      "src": "tex/tree_bamboo.png",
+      "worldWidth": 6.6,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 104,
+      "pixelHeight": 148
+    },
+    "tree_bamboo_b": {
+      "src": "tex/tree_bamboo_b.png",
+      "worldWidth": 6.0,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 96,
+      "pixelHeight": 140
+    },
+    "tree_willow": {
+      "src": "tex/tree_willow.png",
+      "worldWidth": 6.8,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 116,
+      "pixelHeight": 140
+    },
+    "tree_willow_b": {
+      "src": "tex/tree_willow_b.png",
+      "worldWidth": 6.0,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 108,
+      "pixelHeight": 132
+    },
+    "tree_peach": {
+      "src": "tex/tree_peach.png",
+      "worldWidth": 5.4,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 100,
+      "pixelHeight": 120
+    },
+    "tree_peach_b": {
+      "src": "tex/tree_peach_b.png",
+      "worldWidth": 4.8,
+      "anchor": "bottom",
+      "category": "nature",
+      "pixelWidth": 92,
+      "pixelHeight": 112
+    },
+    "bush_maple": {
+      "src": "tex/bush_maple.png",
+      "worldWidth": 2.4,
+      "anchor": "bottom",
+      "category": "bush",
+      "pixelWidth": 56,
+      "pixelHeight": 44
+    },
+    "bush_orange": {
+      "src": "tex/bush_orange.png",
+      "worldWidth": 2.2,
+      "anchor": "bottom",
+      "category": "bush",
+      "pixelWidth": 52,
+      "pixelHeight": 40
+    },
+    "bush_green": {
+      "src": "tex/bush_green.png",
+      "worldWidth": 2.3,
+      "anchor": "bottom",
+      "category": "bush",
+      "pixelWidth": 56,
+      "pixelHeight": 42
+    },
+    "bush_flower": {
+      "src": "tex/bush_flower.png",
+      "worldWidth": 2.3,
+      "anchor": "bottom",
+      "category": "bush",
+      "pixelWidth": 56,
+      "pixelHeight": 42
+    },
+    "bush_flower_gold": {
+      "src": "tex/bush_flower_gold.png",
+      "worldWidth": 2.1,
+      "anchor": "bottom",
+      "category": "bush",
+      "pixelWidth": 52,
+      "pixelHeight": 40
+    },
+    "bush_peach": {
+      "src": "tex/bush_peach.png",
+      "worldWidth": 2.2,
+      "anchor": "bottom",
+      "category": "bush",
+      "pixelWidth": 52,
+      "pixelHeight": 42
+    },
+    "reeds": {
+      "src": "tex/reeds.png",
+      "worldWidth": 1.25,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 40,
+      "pixelHeight": 58
+    },
+    "reeds_b": {
+      "src": "tex/reeds_b.png",
+      "worldWidth": 1.05,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 40,
+      "pixelHeight": 58
+    },
+    "lotus_pad": {
+      "src": "tex/lotus_pad.png",
+      "worldWidth": 1.1,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 36,
+      "pixelHeight": 24
+    },
+    "lotus_flower": {
+      "src": "tex/lotus_flower.png",
+      "worldWidth": 1.1,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 36,
+      "pixelHeight": 24
+    },
+    "grass_tuft": {
+      "src": "tex/grass_tuft.png",
+      "worldWidth": 0.62,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 20,
+      "pixelHeight": 20
+    },
+    "grass_tuft_b": {
+      "src": "tex/grass_tuft_b.png",
+      "worldWidth": 0.6,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 22,
+      "pixelHeight": 18
+    },
+    "flower_red": {
+      "src": "tex/flower_red.png",
+      "worldWidth": 0.65,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 22,
+      "pixelHeight": 22
+    },
+    "flower_white": {
+      "src": "tex/flower_white.png",
+      "worldWidth": 0.65,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 22,
+      "pixelHeight": 22
+    },
+    "flower_gold": {
+      "src": "tex/flower_gold.png",
+      "worldWidth": 0.65,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 22,
+      "pixelHeight": 22
+    },
+    "rock_small": {
+      "src": "tex/rock_small.png",
+      "worldWidth": 1.1,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 34,
+      "pixelHeight": 28
+    },
+    "rock_small_b": {
+      "src": "tex/rock_small_b.png",
+      "worldWidth": 0.95,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 30,
+      "pixelHeight": 24
+    },
+    "rock_moss": {
+      "src": "tex/rock_moss.png",
+      "worldWidth": 1.4,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 42,
+      "pixelHeight": 34
+    },
+    "mushrooms": {
+      "src": "tex/mushrooms.png",
+      "worldWidth": 0.6,
+      "anchor": "bottom",
+      "category": "small",
+      "pixelWidth": 24,
+      "pixelHeight": 20
+    },
+    "ground_grass_a": {
+      "src": "tex/ground_grass_a.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_grass_b": {
+      "src": "tex/ground_grass_b.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_grass_c": {
+      "src": "tex/ground_grass_c.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_grass_gold": {
+      "src": "tex/ground_grass_gold.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_grass_dark": {
+      "src": "tex/ground_grass_dark.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_path_a": {
+      "src": "tex/ground_path_a.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_path_b": {
+      "src": "tex/ground_path_b.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_path_c": {
+      "src": "tex/ground_path_c.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_flagstone_a": {
+      "src": "tex/ground_flagstone_a.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_flagstone_b": {
+      "src": "tex/ground_flagstone_b.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_flagstone_c": {
+      "src": "tex/ground_flagstone_c.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_plaza_a": {
+      "src": "tex/ground_plaza_a.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_plaza_b": {
+      "src": "tex/ground_plaza_b.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_field": {
+      "src": "tex/ground_field.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_tallgrass": {
+      "src": "tex/ground_tallgrass.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "ground_sand": {
+      "src": "tex/ground_sand.png",
+      "category": "ground",
+      "pixelWidth": 32,
+      "pixelHeight": 32,
+      "tile": 32
+    },
+    "cliff_rock": {
+      "src": "tex/cliff_rock.png",
+      "category": "cliff",
+      "pixelWidth": 64,
+      "pixelHeight": 64
+    },
+    "cliff_warm": {
+      "src": "tex/cliff_warm.png",
+      "category": "cliff",
+      "pixelWidth": 64,
+      "pixelHeight": 64
+    },
+    "cliff_dark": {
+      "src": "tex/cliff_dark.png",
+      "category": "cliff",
+      "pixelWidth": 64,
+      "pixelHeight": 64
+    },
+    "stone_wall": {
+      "src": "tex/stone_wall.png",
+      "category": "wall",
+      "pixelWidth": 48,
+      "pixelHeight": 48
+    },
+    "stone_wall_dark": {
+      "src": "tex/stone_wall_dark.png",
+      "category": "wall",
+      "pixelWidth": 48,
+      "pixelHeight": 48
+    },
+    "stone_wall_warm": {
+      "src": "tex/stone_wall_warm.png",
+      "category": "wall",
+      "pixelWidth": 48,
+      "pixelHeight": 48
+    },
+    "plaster": {
+      "src": "tex/plaster.png",
+      "category": "wall",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "wood_wall": {
+      "src": "tex/wood_wall.png",
+      "category": "wood",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "wood_dark": {
+      "src": "tex/wood_dark.png",
+      "category": "wood",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "wood_plank": {
+      "src": "tex/wood_plank.png",
+      "category": "wood",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "wood_plank_v": {
+      "src": "tex/wood_plank_v.png",
+      "category": "wood",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "roof_tiles": {
+      "src": "tex/roof_tiles.png",
+      "category": "roof",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "roof_tiles_warm": {
+      "src": "tex/roof_tiles_warm.png",
+      "category": "roof",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "roof_tiles_jade": {
+      "src": "tex/roof_tiles_jade.png",
+      "category": "roof",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "roof_tiles_dark": {
+      "src": "tex/roof_tiles_dark.png",
+      "category": "roof",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "window_lit": {
+      "src": "tex/window_lit.png",
+      "category": "facade",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "window_dark": {
+      "src": "tex/window_dark.png",
+      "category": "facade",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "door_wood": {
+      "src": "tex/door_wood.png",
+      "category": "facade",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "lattice_rail": {
+      "src": "tex/lattice_rail.png",
+      "category": "deco",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "rope": {
+      "src": "tex/rope.png",
+      "category": "deco",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "plank_fence": {
+      "src": "tex/plank_fence.png",
+      "category": "deco",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "glow_radial": {
+      "src": "tex/glow_radial.png",
+      "category": "fx",
+      "pixelWidth": 64,
+      "pixelHeight": 64
+    },
+    "glow_soft": {
+      "src": "tex/glow_soft.png",
+      "category": "fx",
+      "pixelWidth": 64,
+      "pixelHeight": 64
+    },
+    "glow_tiny": {
+      "src": "tex/glow_tiny.png",
+      "category": "fx",
+      "pixelWidth": 32,
+      "pixelHeight": 32
+    },
+    "shadow_blob": {
+      "src": "tex/shadow_blob.png",
+      "category": "fx",
+      "pixelWidth": 96,
+      "pixelHeight": 48
+    },
+    "shadow_small": {
+      "src": "tex/shadow_small.png",
+      "category": "fx",
+      "pixelWidth": 48,
+      "pixelHeight": 24
+    },
+    "mist_soft": {
+      "src": "tex/mist_soft.png",
+      "category": "fx",
+      "pixelWidth": 160,
+      "pixelHeight": 80
+    },
+    "mist_soft_b": {
+      "src": "tex/mist_soft_b.png",
+      "category": "fx",
+      "pixelWidth": 128,
+      "pixelHeight": 64
+    },
+    "water_noise": {
+      "src": "tex/water_noise.png",
+      "category": "fx",
+      "pixelWidth": 128,
+      "pixelHeight": 128,
+      "wrap": "repeat"
+    },
+    "foam_strip": {
+      "src": "tex/foam_strip.png",
+      "category": "fx",
+      "pixelWidth": 64,
+      "pixelHeight": 12
+    },
+    "flash_burst": {
+      "src": "tex/flash_burst.png",
+      "category": "fx",
+      "pixelWidth": 96,
+      "pixelHeight": 96
+    },
+    "flame_sheet": {
+      "src": "tex/flame_sheet.png",
+      "category": "fx",
+      "frames": 4,
+      "frameWidth": 32,
+      "frameHeight": 40,
+      "sheet": true
+    },
+    "smoke_sheet": {
+      "src": "tex/smoke_sheet.png",
+      "category": "fx",
+      "frames": 4,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "sheet": true
+    },
+    "slash_arc": {
+      "src": "tex/slash_arc.png",
+      "category": "fx"
+    },
+    "sigil_ring": {
+      "src": "tex/sigil_ring.png",
+      "category": "fx",
+      "pixelWidth": 128,
+      "pixelHeight": 128
+    },
+    "particle_leaf": {
+      "src": "tex/particle_leaf.png",
+      "category": "fx",
+      "pixelWidth": 8,
+      "pixelHeight": 8
+    },
+    "particle_leaf_gold": {
+      "src": "tex/particle_leaf_gold.png",
+      "category": "fx",
+      "pixelWidth": 8,
+      "pixelHeight": 8
+    },
+    "particle_petal": {
+      "src": "tex/particle_petal.png",
+      "category": "fx",
+      "pixelWidth": 8,
+      "pixelHeight": 8
+    },
+    "particle_firefly": {
+      "src": "tex/particle_firefly.png",
+      "category": "fx",
+      "pixelWidth": 8,
+      "pixelHeight": 8
+    },
+    "particle_ember": {
+      "src": "tex/particle_ember.png",
+      "category": "fx",
+      "pixelWidth": 8,
+      "pixelHeight": 8
+    },
+    "particle_dust": {
+      "src": "tex/particle_dust.png",
+      "category": "fx",
+      "pixelWidth": 8,
+      "pixelHeight": 8
+    },
+    "particle_foam": {
+      "src": "tex/particle_foam.png",
+      "category": "fx",
+      "pixelWidth": 8,
+      "pixelHeight": 8
+    }
+  },
+  "art": {},
+  "signs": {
+    "sign_shrine": {
+      "src": "tex/sign_shrine.png",
+      "text": "守火祠",
+      "style": "red"
+    },
+    "sign_teahouse": {
+      "src": "tex/sign_teahouse.png",
+      "text": "歇云居",
+      "style": "wood"
+    },
+    "sign_smithy": {
+      "src": "tex/sign_smithy.png",
+      "text": "铁匠铺",
+      "style": "wood"
+    },
+    "sign_herb": {
+      "src": "tex/sign_herb.png",
+      "text": "百草庐",
+      "style": "wood"
+    },
+    "sign_pavilion": {
+      "src": "tex/sign_pavilion.png",
+      "text": "望山亭",
+      "style": "wood"
+    },
+    "sign_elder": {
+      "src": "tex/sign_elder.png",
+      "text": "岑宅",
+      "style": "wood"
+    },
+    "sign_hermit": {
+      "src": "tex/sign_hermit.png",
+      "text": "枕山居",
+      "style": "wood"
+    },
+    "sign_gate": {
+      "src": "tex/sign_gate.png",
+      "text": "岚溪村",
+      "style": "wood"
+    },
+    "sign_altar": {
+      "src": "tex/sign_altar.png",
+      "text": "圣火祭坛",
+      "style": "stone"
+    },
+    "sign_ferry": {
+      "src": "tex/sign_ferry.png",
+      "text": "雾隐渡",
+      "style": "wood"
+    },
+    "banner_tea": {
+      "src": "tex/banner_tea.png",
+      "text": "茶",
+      "kind": "banner"
+    },
+    "banner_food": {
+      "src": "tex/banner_food.png",
+      "text": "食",
+      "kind": "banner"
+    },
+    "banner_travel": {
+      "src": "tex/banner_travel.png",
+      "text": "旅",
+      "kind": "banner"
+    },
+    "banner_herb": {
+      "src": "tex/banner_herb.png",
+      "text": "药",
+      "kind": "banner"
+    },
+    "banner_shrine": {
+      "src": "tex/banner_shrine.png",
+      "text": "火",
+      "kind": "banner"
+    },
+    "sign_cottage": {
+      "src": "tex/sign_cottage.png",
+      "text": "听泉居",
+      "style": "wood"
+    },
+    "sign_wild": {
+      "src": "tex/sign_wild.png",
+      "text": "雾隐山径",
+      "style": "stone"
+    }
+  },
+  "updatedAt": "pipeline-v1"
+}
